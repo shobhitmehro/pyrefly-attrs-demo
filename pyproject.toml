@@ -1,0 +1,13 @@
+[project]
+name = "pyrefly-attrs-demo"
+version = "0.1.0"
+description = "A tiny demo showing Pyrefly's built-in attrs support."
+requires-python = ">=3.11"
+dependencies = ["attrs>=20.1.0"]
+
+[dependency-groups]
+dev = ["pyrefly>=1.2.0.dev1"]
+
+[tool.pyrefly]
+project-includes = ["examples"]
+python-version = "3.11.0"
