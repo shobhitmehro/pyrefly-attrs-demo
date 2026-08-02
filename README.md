@@ -7,13 +7,12 @@ the box.
 
 ## Setup
 
-attrs support is available in Pyrefly as of `1.2.0.dev1` and ships in the `1.2.0`
-stable release. Until `1.2.0` is out, install the pre-release:
+attrs support is available in Pyrefly `1.2.0` and later:
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install attrs
-pip install pyrefly==1.2.0.dev1   # the pre-release with attrs support
+pip install pyrefly==1.2.0
 ```
 
 ## Run the type checker
